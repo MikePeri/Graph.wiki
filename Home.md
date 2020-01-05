@@ -61,7 +61,47 @@ The class consists of the following functions:
 
 9. edgeSize: return the number of edges (assume directional graph).
 
- 
+## gui
+
+This package contains the class Graph_GUI and its test. 
+
+### Graph_GUI
+
+1. Constructors: this class has an empty constructor and another one that can receive a DGraph. 
+
+2. init: initialize a window. It is a private method that is called from the constructors. If you used the empty constructor, then the window will be empty; if you called a constructor with a DGraph, it will show the graph on the screen.
+
+The menu options:
+
+1. file -> save to file
+
+2. file -> open fron file
+
+3. Option -> isConnected? 
+
+If you click on this option, you will see a pop-up window which will tell you if the graph is strongly connected or not.
+
+4. Options -> Shortest Path
+
+In this option, you will need to enter the id of the source node in a pop-up window, and then the id of the destination node in another pop-up window. It will show you in the red lines the sortest path between the two nodes you entered.
+
+5. Options -> TSP
+
+First, you will need to enter the number of the nodes that you would like to enter. Then, enter the nodes you would like to have in the path. Just like the shortest path, it will show in red the path between all the nodes.
+
+6. Action -> Connect
+
+This action will connect between two existing node. If the edge already exist, this action will change the weight of the edge. 
+
+7. Action -> add a node
+
+This action will enable the option to add a node by clicking on the screen. If you would like to add a number of nodes, you will have to click on this option before every node.
+
+8. Action -> add a node with coordinates
+
+This action will add a node with the specified x and y. 
+
+
 
 
 

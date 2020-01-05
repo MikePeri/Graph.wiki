@@ -13,11 +13,13 @@ In this package, there is the class Graph_algo, and its interface. It consists o
 3. isConnected, which returns true if and only if there is a valid path from every node to each. In this function, we create the transpose of a given graph. Then, we use the SCC algorithm and count how many SCC are there. If there is one, the graph is connected, and the function returns true. If there is more then one, we return flase, because that means there is a node which cannot be reached by another. 
 The running time of this function is O(E+V).
 
-5. shortestPathDist, which returns the length of the shortest path between a given source node to a given destination node;
+5. shortestPathDist, which returns the length of the shortest path between a given source node to a given destination node. Time Complexity isn't the calssic O(E+V*log(V)) Because we don't use Min Heap DS. Instead, the time complexity is O(n^2)
 
 6. shortestPath, which returns the the shortest path between src to dest as an ordered List of nodes. For this algorithm and the previous one we used the Dijkstra algorithm. For more information, see: https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
+We use the path that ShortestPathDist made, so this function's time is O(n^2).
 
-7. TSP, computes a relatively short path which visit each node in the targets List. This is NOT the classical traveling salesman problem, as you can visit a node more than once, and there is no need to return to source node - just a simple path going over all nodes in the list.
+7. TSP, computes a relatively short path which visit each node in the targets List. This is NOT the classical traveling salesman problem, as you can visit a node more than once, and there is no need to return to source node - just a simple path going over all nodes in the list. We simply go with the flow of the list and use Shortest Path on pair of each pair of vertices with n shuffles. Assume that the targets is a set of k vertices so: Time Complexity is about: O(k*n^3). 
+if k=n: Time Complexity: O(n^4).
 
 ## dataStructures
 
